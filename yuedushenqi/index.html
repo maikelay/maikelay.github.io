@@ -5,18 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>电子书阅读器-追书神器</title>
 <style>
-:root { color-scheme: dark; --bg:#0b1020; --card:#121a2f; --text:#e8eefc; --muted:#9aa6c3; --line:#24304d; --accent:#818cf8; }
+:root { color-scheme: light dark; --bg:#ffffff; --card:#f5f5f7; --text:#1d1d1f; --muted:#6e6e73; --line:rgba(0,0,0,0.10); --accent:#1d1d1f; --surface:#f5f5f7; }
+@media (prefers-color-scheme: dark){ :root { --bg:#000000; --card:#161617; --text:#f5f5f7; --muted:#a1a1a6; --line:rgba(255,255,255,0.14); --accent:#f5f5f7; --surface:#1d1d1f; } }
 *{box-sizing:border-box}
 body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB",sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
 main{max-width:840px;margin:0 auto;padding:40px 20px 56px}
 h1{font-size:28px;margin:0 0 6px}
-p{color:var(--muted)} a{color:var(--accent)}
+p{color:var(--muted)} a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
 .meta{font-size:13px;color:var(--muted);margin:0}
 .app-hero{display:flex;gap:18px;align-items:center;margin-bottom:28px}
-.app-icon{width:96px;height:96px;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#0a0f1c;flex:0 0 auto}
+.app-icon{width:96px;height:96px;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:var(--surface);flex:0 0 auto}
 .app-icon img{width:100%;height:100%;display:block;object-fit:cover}
 .shot-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.shot-grid img{width:100%;height:auto;display:block;border-radius:16px;border:1px solid var(--line);background:#0a0f1c}
+.shot-grid img{width:100%;height:auto;display:block;border-radius:16px;border:1px solid var(--line);background:var(--surface)}
 .app-desc{margin:28px 0 0;font-size:16px;color:var(--muted);white-space:pre-wrap}
 .app-footer{margin-top:56px;padding-top:28px;border-top:1px solid var(--line);text-align:center}
 .app-footer h2{font-size:16px;margin:0 0 8px}
