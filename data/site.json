@@ -136,6 +136,43 @@
         }
       },
       "siteUrl": "yuedushenqi/"
+    },
+    {
+      "id": "pandanote",
+      "order": 2,
+      "isExample": false,
+      "appleId": "1559570485",
+      "bundleId": "com.liujianyuan.PandaNote",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1559570485",
+      "iconUrl": "",
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ],
+      "ascLocales": [
+        "zh-Hans",
+        "zh-Hant",
+        "en-US"
+      ],
+      "accent": {
+        "from": "#1D1D1F",
+        "to": "#6E6E73"
+      },
+      "locales": {
+        "zh-Hans": {
+          "name": "熊猫日记-专属私密小空间",
+          "tagline": "本地私密日记本，记录每天心情",
+          "blurb": "安静可爱的本地日记本，独立密码保护的私密空间。",
+          "highlights": []
+        },
+        "en": {
+          "name": "Panda Diary - Private Space",
+          "tagline": "Private diary, kept on device",
+          "blurb": "A quiet, cute diary stored on your device, with a passcode-locked Private Space.",
+          "highlights": []
+        }
+      },
+      "siteUrl": "pandanote/"
     }
   ]
 }
